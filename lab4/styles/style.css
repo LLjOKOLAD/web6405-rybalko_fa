@@ -76,7 +76,7 @@ body{
 .intro__img:hover{ transform: scale(1.03); }
 
 /* -----------------------
-   TABLE (как в ЛР2, но с улучшенным стилем)
+   TABLE
    ----------------------- */
 .cat-table{
     width:90%;
@@ -115,7 +115,7 @@ body{
 .cat-table td:nth-child(3){ text-align:right; }
 
 /* -----------------------
-   BREED (flex row as in LR2)
+   BREED 
    ----------------------- */
 .breed{
     display:flex;
@@ -133,7 +133,7 @@ body{
 .breed__desc{ margin:0; font-size:16px; }
 
 /* -----------------------
-   GALLERY (LR2 but enhanced)
+   GALLERY 
    ----------------------- */
 .gallery{
     display:flex;
@@ -244,7 +244,7 @@ body{
 .form__checkbox{ width:16px; height:16px; accent-color: var(--accent); }
 
 /* -----------------------
-   Animated submit button (CSS animation requirement)
+   Animated submit button
    ----------------------- */
 @keyframes pulse {
     0% { transform: scale(1); box-shadow: 0 8px 20px rgba(224,62,50,0.18); }

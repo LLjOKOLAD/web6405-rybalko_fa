@@ -49,6 +49,7 @@ function recSumTo(n) {
  * @param {*} n
  */
 function factorial(n) {
+    if (n < 0) return null;
     var result = 1;
 
     while (n > 0)
